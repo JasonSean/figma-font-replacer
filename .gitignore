@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+coverage/
+test-results/
+*.log
+release/
+dist/
+Font-Replacer-preview.html
+README.local.md
+AGENTS.md
+docs/*
+!docs/screenshots/
+.env*
