@@ -4,7 +4,60 @@ English · [简体中文](README.zh-CN.md) · [Open in Figma Community](https://
 
 **Replace fonts across your Figma designs in just a few clicks.**
 
-Choose a font family, preview every matching text range, and check how each weight will translate to the new family. In a mixed-font label, you can change the body text while keeping a product name in its original typeface.
+Font Replacer helps designers quickly find and replace specific font families across pages, frames, and text layers without manually editing each text element.
+
+Whether you're updating a design system, switching brand fonts, or standardizing typography across a large project, Font Replacer makes the process faster and easier.
+
+## ✨ Key Features
+
+### 1. Flexible Replacement Scope
+
+- Current Page — Replace fonts on the current page (default).
+- Entire File — Replace fonts across all pages.
+- Selected Layers — Replace fonts only within selected frames or layers.
+
+### 2. Precise Font Replacement
+
+- Choose the original font and target font.
+- Automatically find matching text layers.
+- Replace only the specified font family.
+- Leave unrelated fonts unchanged.
+
+### 3. Smart Font Weight Matching
+
+- Automatically match corresponding font weights.
+- Preserve Regular, Medium, Semibold, Bold, and other styles whenever supported.
+- Handle differences in available font weights.
+
+### 4. Preserve Text Formatting
+
+- Keep original font sizes.
+- Preserve line height, letter spacing, colors, and alignment.
+- Maintain existing text content and layer structure.
+
+### 5. Mixed Font Support
+
+- Detect multiple fonts within the same text layer.
+- Replace only matching text segments.
+- Keep other font styles untouched.
+
+### 6. Efficient Workflow
+
+- Quickly scan multiple frames and pages.
+- Reduce repetitive manual font editing.
+- Simplify typography updates in large Figma projects.
+
+## 🎯 Perfect For
+
+- Design system updates
+- Brand font migrations
+- Large-scale UI design projects
+- Typography standardization
+- Multi-page Figma files
+
+**Replace fonts faster. Keep your designs consistent.**
+
+> Note: Different fonts may have different character widths and metrics, so some text wrapping or layout changes may occur after replacement.
 
 ## From scan to report
 
